@@ -155,4 +155,3 @@ Em vez disso, passamos a flag `--download-sections` diretamente ao `yt-dlp`. O m
 Todas as variáveis de configuração (cores) e de cálculos intermédios foram declaradas com `set -l` (local). Isto garante que o ambiente da shell do utilizador não é poluído com lixo (ex: `$c_red` ou `$clean_title`) após a execução da função terminar.
 
 Se precisares de **precisão milimétrica** (frame-perfect), é necessário forçar a re-codificação. Podes fazer isto editando a função e adicionando a flag `--force-keyframes-at-cuts` ao comando `yt-dlp`. Tenho em conta que isto tornará o processo consideravelmente mais lento e consumirá mais CPU, pois o `ffmpeg` terá de re-codificar o segmento do zero.
-```
